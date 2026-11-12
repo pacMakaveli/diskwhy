@@ -1,0 +1,12 @@
+{
+  "owner": "pacMakaveli",
+  "name": "diskwhy",
+  "title": "Diskwhy",
+  "description": "A local web dashboard for developer Macs. It sizes the usual space hogs (Xcode, simulators, package caches, Homebrew, Docker, stale Postgres and MySQL data directories, node_modules), lets you drill into any folder, and removes items behind strict safety guards.",
+  "type": "tool",
+  "stack": "python",
+  "addons": [],
+  "license": "Proprietary",
+  "visibility": "public",
+  "standard": "tool"
+}
